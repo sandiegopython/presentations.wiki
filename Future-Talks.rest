@@ -1,0 +1,7 @@
+Ideas for Talks
+---------------
+
+- Workflow and Deployment Processes for Python-powered (Django?) websites
+- Testing with Python (and Django?)
+- Python code introspection/debugging
+- Functional Python programming
