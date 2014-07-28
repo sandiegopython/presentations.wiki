@@ -98,9 +98,9 @@ Scientific and Data Topics in Python
 - creating interactive learning/teaching materials
 - astropy
 
-Bioinformatics
-- biopython
-- rpy2.bioconductor
+Bioinformatics 
+- biopython 
+- rpy2.bioconductor 
 
 Documentation
 
