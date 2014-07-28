@@ -3,12 +3,16 @@ Lightning Talk Ideas (5 minutes)
 
 Python Language Stuff
 
+- Decorators
 - Descriptors
 - Duck typing
-- Bare exceptions and how to annoy your users
+- Bare exceptions
 - tuples vs. lists
 - variables are just name tags (mutability, passing by reference)
 - threading
+- Generators (how yield works)
+- __future__
+- sets
 
 Cool Standard Library Stuff
 
