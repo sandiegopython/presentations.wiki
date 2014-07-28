@@ -77,3 +77,31 @@ Automation
 - ansible / chef / puppet / salt
 - fabric
 - buildout
+
+Scientific and Data Topics in Python
+
+- IPython notebook
+- Project Jupyter and colaboratory project
+- SciPy
+- NumPy
+- pandas
+- SymPy
+- scikit-learn
+- scikit-image
+- visualization bokeh, d3
+- conda package manager and binstar 
+- reproducible science and workflow
+- creating interactive learning/teaching materials
+- astropy
+
+Documentation
+
+- Sphinx
+- read the docs
+- restructured text (rst)
+- markdown (md)
+
+Perspectives from Beginners and those new to Python
+- Installation 
+- web tools for development (python anywhere, wakari, sagemath cloud)
+- learning resources and tools
