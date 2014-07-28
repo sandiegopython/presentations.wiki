@@ -1,0 +1,62 @@
+Lightning Talk Ideas (5 minutes)
+--------------------------------
+
+Python Language Stuff
+
+- Descriptors
+- Duck typing
+- Bare exceptions and how to annoy your users
+- tuples vs. lists
+- variables are just name tags (mutability, passing by reference)
+- threading
+
+Cool Standard Library Stuff
+
+- poplib/imaplib
+- collections.Counter
+- collections.defaultdict
+- collections.OrderedDict
+
+Code cleanliness and workflow
+
+- PEP8
+- EditorConfig
+- cookie cutter
+- tmux and tmuxstart
+- gpg
+- wrapt
+
+Web stuff
+
+- purl
+- selenium
+- requests
+- pelican
+
+Data manipulation
+
+- unicode-csv
+
+Graphics
+
+- PIL is dead, long live pillow
+
+Django
+
+- django-debug-toolbar
+- django-rest-framework
+- django-widget-tweaks
+- django-social-auth
+- parsley and django-parsley
+- django-model-utils (focus on one or only a few features)
+- djago-simple-history
+- django-relatives
+
+Testing
+
+- tox
+- using WebTest
+- needle
+- selenium
+- splinter
+- behave
