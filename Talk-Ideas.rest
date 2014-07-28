@@ -16,10 +16,11 @@ Cool Standard Library Stuff
 - collections.Counter
 - collections.defaultdict
 - collections.OrderedDict
+- namedtuple
 
 Code cleanliness and workflow
 
-- PEP8
+- PEP8 / flake8 / pylint
 - EditorConfig
 - cookie cutter
 - tmux and tmuxstart
@@ -52,6 +53,13 @@ Django
 - djago-simple-history
 - django-relatives
 
+Pyramid (and related tools)
+
+- pyramid
+- sqlalchemy
+- alembic
+
+
 Testing
 
 - tox
@@ -60,3 +68,12 @@ Testing
 - selenium
 - splinter
 - behave
+- pytest and related plugins (django, bdd, xdist)
+
+Automation
+
+- Jenkins & github
+- vagrant
+- ansible / chef / puppet / salt
+- fabric
+- buildout
