@@ -103,6 +103,13 @@ Bioinformatics
 - biopython
 - rpy2.bioconductor
 
+3D, Animation
+
+- blender
+- maya
+- pymol
+- 
+
 Documentation
 
 - Sphinx
