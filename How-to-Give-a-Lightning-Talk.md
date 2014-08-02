@@ -9,4 +9,4 @@ What to talk about?
 
 Don't know what you want to talk about?
 
-Here are some [lightning talk ideas][Talk Ideas].
+Here are some [[lightning talk ideas|Talk Ideas]].
