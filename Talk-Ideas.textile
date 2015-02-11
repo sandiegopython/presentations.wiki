@@ -1,6 +1,15 @@
 Lightning Talk Ideas (5 minutes)
 --------------------------------
 
+Learning, Teaching, Exploring
+
+- Something neat you learned
+- Something you had difficulty learning
+- Something you had difficulty teaching
+- A different way to think of or teach a concept
+- Opinions on good ways to learn or teach
+- Something weird/fun (preferably, but not necessarily Python-related)
+
 Python Language Stuff
 
 - Decorators
